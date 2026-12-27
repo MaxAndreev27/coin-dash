@@ -11,6 +11,12 @@ func update_timer(value):
 	$MarginContainer/Time.text = str(value)
 
 
+func update_lives(value: int):
+	for index in $Lives.get_child_count():
+		var heart: TextureRect = $Lives.get_child(index)
+		heart.modulate = Color.WHITE if index < value else Color(0.35, 0.35, 0.35, 0.65)
+
+
 func show_message(text):
 	$Message.text = text
 	$Message.show()

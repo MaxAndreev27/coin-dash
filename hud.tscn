@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dtu06ig5ceogw" path="res://hud.gd" id="1_o4v7o"]
 [ext_resource type="FontFile" uid="uid://bh61ehiw3h71h" path="res://assets/Kenney Bold.ttf" id="2_8ur8o"]
+[ext_resource type="Texture2D" path="res://assets/heart.svg" id="3_heart"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_3mvqt"]
 font = ExtResource("2_8ur8o")
@@ -49,6 +50,33 @@ text = "0"
 label_settings = SubResource("LabelSettings_3mvqt")
 horizontal_alignment = 2
 vertical_alignment = 1
+
+[node name="Lives" type="HBoxContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 8.0
+offset_bottom = 48.0
+grow_horizontal = 2
+alignment = 1
+theme_override_constants/separation = 6
+
+[node name="Heart1" type="TextureRect" parent="Lives"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("3_heart")
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="Lives"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("3_heart")
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="Lives"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("3_heart")
+stretch_mode = 5
 
 [node name="Timer" type="Timer" parent="." unique_id=1094393667]
 wait_time = 2.0

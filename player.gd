@@ -36,12 +36,14 @@ func _process(delta):
 
 
 func start():
+	monitoring = true
 	set_process(true)
 	position = screensize / 2
 	$AnimatedSprite2D.play("idle")
 
 
 func die():
+	set_deferred("monitoring", false)
 	$AnimatedSprite2D.play("hurt")
 	set_process(false)
 
@@ -54,5 +56,5 @@ func _on_area_entered(area):
 		area.pickup()
 		pickup.emit("powerup")
 	if area.is_in_group("obstacles"):
-		hurt.emit()
 		die()
+		hurt.emit()

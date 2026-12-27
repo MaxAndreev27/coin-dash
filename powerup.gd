@@ -29,4 +29,8 @@ func _on_lifetime_timeout():
 
 func _on_area_entered(area):
 	if area.is_in_group("obstacles"):
-		position = Vector2(randi_range(0, screensize.x), randi_range(0, screensize.y))
+		var game := get_parent()
+		if game.has_method("find_safe_spawn_position"):
+			var spawn_position: Variant = game.call("find_safe_spawn_position", 24.0)
+			if spawn_position is Vector2:
+				position = spawn_position
