@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement or new gameplay feature.
+title: "[Feature]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before submitting.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What would this change improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or improvement you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other solutions or trade-offs?
+    validations:
+      required: false

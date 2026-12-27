@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem in Coin Dash.
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before submitting. Do not include secrets or personal information.
+  - type: input
+    id: godot-version
+    attributes:
+      label: Godot version
+      description: For example, 4.8 stable.
+      placeholder: 4.8 stable
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      placeholder: Linux, Windows, or macOS
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest set of steps that reproduces the problem.
+      placeholder: |
+        1. Start a new game.
+        2. Move into a cactus.
+        3. Observe what happens.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant errors or screenshots
+      description: Paste relevant Godot output or attach a screenshot. Remove private information first.
+    validations:
+      required: false
