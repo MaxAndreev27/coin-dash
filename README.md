@@ -1,5 +1,7 @@
 # Coin Dash
 
+<img src="docs/images/coin-dash.png" alt="Coin Dash gameplay" width="360">
+
 Coin Dash is a small 2D arcade game built with Godot 4.8 and GDScript. Move the player around the arena, collect coins, avoid cacti, and keep the countdown going for as long as possible.
 
 This is a learning project based on the Coin Dash chapter in [Godot 4 Game Development Projects, Second Edition](https://github.com/PacktPublishing/Godot-4-Game-Development-Projects-Second-Edition). It has been adapted with additional gameplay behavior and assets.
